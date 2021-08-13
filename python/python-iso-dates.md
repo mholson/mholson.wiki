@@ -1,6 +1,6 @@
 # Python ISO Dates
 
-The following are some examples using [[../iso-date-codes]] in Python.
+The following are some examples using [iso-date-codes](../iso-date-codes) in Python.
 
 ```python
 import time
