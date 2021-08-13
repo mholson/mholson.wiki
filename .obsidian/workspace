@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "python/python-iso-dates.md",
+            "file": "Home.md",
             "mode": "source"
           }
         }
@@ -68,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "python/python-iso-dates.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -88,9 +88,9 @@
   },
   "active": "fd39ec1529730e96",
   "lastOpenFiles": [
-    "python/python-iso-dates.md",
-    "iso-date-codes.md",
+    "Home.md",
     "Git.md",
-    "Home.md"
+    "python/python-iso-dates.md",
+    "iso-date-codes.md"
   ]
 }
