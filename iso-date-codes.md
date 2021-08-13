@@ -25,4 +25,4 @@
 | %Y    | Year with century as a decimal number.                              |
 | %z    | UTC offset in the form +HHMM or -HHMM.                              |
 | %Z    | Time zone name (empty string if the object is naive).               |
-| %%    | A literal '%' character.                                            |
+| %%  	  | A literal '%' character.                                            |

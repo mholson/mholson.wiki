@@ -1,0 +1,96 @@
+{
+  "main": {
+    "id": "0d24c330d688a583",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd39ec1529730e96",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "python/python-iso-dates.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2c86d1e5b15fbb52",
+    "type": "split",
+    "children": [
+      {
+        "id": "eac68a6ea58fd6a4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b23332fbc10a4c0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "c80d2b5c73a4686d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "22bf3a577a18b266",
+    "type": "split",
+    "children": [
+      {
+        "id": "c8ceab0abec83867",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5a1d941371c2d19c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "python/python-iso-dates.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "fd39ec1529730e96",
+  "lastOpenFiles": [
+    "python/python-iso-dates.md",
+    "iso-date-codes.md",
+    "Git.md",
+    "Home.md"
+  ]
+}
